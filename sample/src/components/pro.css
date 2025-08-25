@@ -1,0 +1,102 @@
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+.img{
+    border: 2px solid rgb(49, 88, 196);
+    border-radius:20px;
+    
+    padding: 2x;
+  
+}
+
+
+.img2{
+  border: 1px solid rgb(49, 88, 196);
+    border-radius:3px;
+}
+
+body{
+  background-color: rgba(40, 48, 55, 0.48);
+}
+.navitem{
+  margin-left: -90px;
+}
+
+
+.nav-buttons {
+  display: flex;
+  align-items: center;
+  
+}
+
+
+.menu-icon {
+  display: none;
+}
+
+.nav-btn {
+  transition: all 0.3s ease;
+}
+
+.nav-buttons.text:hover {
+  color: #ffffff;
+  
+  border-radius: 5px;
+}
+
+.vishal-name {
+  color: #00e5ff;
+  font-weight: bold;
+}
+
+.highlight-role {
+  color: #ff8c00;
+  font-weight: bold;
+}
+
+
+
+@media (max-width: 768px) {
+  .nav-buttons {
+    display: none; 
+  }
+
+  .menu-icon {
+    display: inline-flex !important; 
+  }
+}
+
+
+.portfolio-title {
+  
+  text-shadow: 0 0 4px #276ff5ff, 0 0 4px #2798f5ff;
+  will-change: transform, opacity;
+}
+  
+
+
+
+@keyframes slideFade {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.text-slider {
+  animation: slideFade 2s ease-in-out;
+  font-weight: bold;
+}
+
+
+
